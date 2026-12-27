@@ -37,9 +37,3 @@ The Raspberry Pi runtime (pi/) reads the cane's accelerometer and turns the stre
 
 - Choice: the Expo app runs end to end with no backend (mock API, demo accounts), with the live mode behind an explicit URL setting; the cane wire format is a documented file (mobile/PROTOCOL.md, mobile/README.md).
 - Evidence: 152 mobile tests and a clean type-check on the reviewed branch (README status); pure chart logic ("no-data-is-not-zero") is separated for testing.
-
-## Interview questions this doc should let the owner answer
-
-- The webhook endpoint hangs for 30 seconds. What does the cane user experience in those 30 seconds?
-- Why does a stumble never alarm, and where is that decision made in code?
-- A caregiver opens the app without patient consent. What do they see, and what enforces it?
